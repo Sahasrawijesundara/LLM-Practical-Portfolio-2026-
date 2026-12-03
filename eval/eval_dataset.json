@@ -1,0 +1,62 @@
+﻿[
+  {
+    "question": "What are the five UGC and Ministry of Higher Education approved degrees offered by NSBM Faculty of Computing?",
+    "expected_keyword": "BSc in Management Information Systems (Special)"
+  },
+  {
+    "question": "Which international universities has NSBM Faculty of Computing partnered with?",
+    "expected_keyword": "University College Dublin"
+  },
+  {
+    "question": "What is the module code and credit value for Cryptography in the Computer Science degree?",
+    "expected_keyword": "CS302.3"
+  },
+  {
+    "question": "What is the module code for Information Assurance and Security?",
+    "expected_keyword": "CS306.3"
+  },
+  {
+    "question": "What is the aim of the Bachelor of Science (Honours) in Computer Science program?",
+    "expected_keyword": "competent and well moulded computer professionals"
+  },
+  {
+    "question": "What is the module code and credit value for the CS Honours Award Project in Year 04?",
+    "expected_keyword": "CS401.6"
+  },
+  {
+    "question": "How does the Internship module contribute to GPA calculation and credit requirements?",
+    "expected_keyword": "does not contribute to the GPA calculation"
+  },
+  {
+    "question": "What is the module code and credit value for the Internship module in the computing honours degrees?",
+    "expected_keyword": "SE305.6"
+  },
+  {
+    "question": "What is the duration and academic progression for the BSc in Management Information Systems (Special)?",
+    "expected_keyword": "4 Years"
+  },
+  {
+    "question": "What is the module code for Disaster Recovery and High Availability Techniques?",
+    "expected_keyword": "CN406.3"
+  },
+  {
+    "question": "What is the module code for Software Verification and Validation in Year 03 of Software Engineering?",
+    "expected_keyword": "SE309.3"
+  },
+  {
+    "question": "What is the module code and credit value for the SE Honours Award Project?",
+    "expected_keyword": "SE401.6"
+  },
+  {
+    "question": "What is the module code for Intrusion Prevention, Detection & Response in Year 04 of Computer Networks?",
+    "expected_keyword": "CN403.3"
+  },
+  {
+    "question": "What is the duration of the BSc in Multimedia degree and how long is its mandatory internship?",
+    "expected_keyword": "90-day internship"
+  },
+  {
+    "question": "What is the module code and credit value for Dissertation in Year 03 of BSc in Multimedia?",
+    "expected_keyword": "MM 1029"
+  }
+]

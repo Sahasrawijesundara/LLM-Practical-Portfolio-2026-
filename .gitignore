@@ -1,0 +1,6 @@
+rag_env/
+chroma_db/
+_pycache_/
+*.pyc
+*.zip
+.env
